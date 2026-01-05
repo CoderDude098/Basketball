@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HoopsCentral | Global Stats Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <span><i class="fa-solid fa-basketball"></i></span> HOOPS<span style="color:var(--accent)">CENTRAL</span>
+        </div>
+        <div class="nav-links">
+            <a href="#" onclick="switchLeague('nba')" class="nav-item active" id="nav-nba">NBA</a>
+            <a href="#" onclick="switchLeague('ncaa')" class="nav-item" id="nav-ncaa">NCAA</a>
+            <a href="#" onclick="switchLeague('fiba')" class="nav-item" id="nav-fiba">FIBA</a>
+            <a href="#" onclick="switchLeague('euro')" class="nav-item" id="nav-euro">EuroLeague</a>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+        
+        <header class="league-header" id="league-header">
+            <h1 id="league-title">NBA <span style="font-weight:300">DAILY</span></h1>
+            <p id="league-date">Jan 5, 2026</p>
+        </header>
+
+        <section class="stats-grid">
+            
+            <div class="stat-card hero-card">
+                <div class="card-label"><i class="fa-solid fa-fire"></i> TOP SCORER OF THE DAY</div>
+                <div class="hero-content" id="top-scorer-content">
+                    <div class="loader"></div>
+                </div>
+            </div>
+
+            <div class="stat-card scores-card">
+                <div class="card-label"><i class="fa-solid fa-stopwatch"></i> LATEST SCORES</div>
+                <div class="scores-list" id="scores-list">
+                    <div class="loader"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="news-section">
+            <h2 class="section-title">HEADLINES <span style="color:var(--text-gray); font-size:1rem; font-weight:400;">/ UPDATED HOURLY</span></h2>
+            <div class="news-grid" id="news-grid">
+                </div>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

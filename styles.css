@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Inter:wght@300;400;600&display=swap');
+
+
+:root {
+  --bg-dark: #0b0e14;
+  --card-bg: #151a23;
+  --text-white: #ffffff;
+  --text-gray: #9ca3af;
+  --accent: #3b82f6;
+  /* Default Blue */
+
+  /* League Colors */
+  --nba: #C9082A;
+  --ncaa: #0065A8;
+  --fiba: #FFC72C;
+  --euro: #FE5000;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- NAV --- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: rgba(21, 26, 35, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-item {
+  color: var(--text-gray);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* --- DASHBOARD --- */
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.league-header {
+  margin-bottom: 30px;
+  border-left: 5px solid var(--accent);
+  padding-left: 20px;
+}
+
+h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 3rem;
+  margin: 0;
+  line-height: 1;
+}
+
+#league-date {
+  color: var(--text-gray);
+  margin-top: 5px;
+}
+
+/* --- STATS GRID --- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  /* Top Scorer is slightly wider */
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-gray);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* TOP SCORER HERO STYLE */
+.hero-card {
+  background: linear-gradient(145deg, var(--card-bg) 0%, rgba(255, 255, 255, 0.03) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-layout {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--accent);
+}
+
+.hero-stats h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.hero-stats p {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+  margin: 0 0 10px 0;
+}
+
+.big-stat {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+
+/* SCORES LIST */
+.scores-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.score-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.score-teams {
+  font-weight: 500;
+}
+
+.score-pts {
+  font-weight: 700;
+  color: white;
+}
+
+.score-status {
+  font-size: 0.8rem;
+  color: var(--text-gray);
+}
+
+/* NEWS */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.news-card {
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 20px;
+}
+
+.news-title {
+  font-family: 'Oswald', sans-serif;
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+}
+
+.news-desc {
+  font-size: 0.9rem;
+  color: var(--text-gray);
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+}
